@@ -43,7 +43,16 @@ img{max-width:100%;display:block}
 .rating .star{color:#ffb800}
 
 .why{padding:70px 20px;background:#fff;text-align:center}
-.why h2{font-size:2rem;font-weight:700;margin-bottom:50px}
+.why h2{font-size:2rem;font-weight:700;margin-bottom:40px}
+.faq-list{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+.faq{border:2px solid #e63946;border-radius:12px;background:#fff;overflow:hidden;transition:.3s}
+.faq.open{box-shadow:0 8px 24px rgba(230,57,70,.15)}
+.faq-q{width:100%;background:none;border:none;display:flex;justify-content:space-between;align-items:center;padding:16px 20px;cursor:pointer;font-family:inherit;font-size:1rem;font-weight:700;color:#000;text-align:right;gap:14px}
+.faq-q:hover{background:#fff5f6}
+.faq-icon{width:30px;height:30px;border-radius:50%;background:#e63946;color:#fff;display:flex;align-items:center;justify-content:center;font-size:1.3rem;font-weight:700;flex-shrink:0;transition:.3s}
+.faq.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;padding:0 20px;color:#333;font-size:.95rem;line-height:1.8;text-align:right;transition:max-height .3s,padding .3s}
+.faq.open .faq-a{max-height:300px;padding:0 20px 18px}
 .features-list{max-width:400px;margin:0 auto;display:flex;flex-direction:column;gap:48px}
 .feat{text-align:center}
 .icon-circle{width:90px;height:90px;border:3px solid #e63946;border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 20px;font-size:2.2rem;color:#e63946;font-weight:800}
@@ -126,25 +135,36 @@ img{max-width:100%;display:block}
 </section>
 
 <section class="why">
-  <h2>لماذا Al Watani Telecom؟</h2>
-  <div class="features-list">
-    <div class="feat">
-      <div class="icon-circle">⚡</div>
-      <h3>فورًا</h3>
-      <p>أرسل شحنات في أي وقت تحتاجه، الآن. جميع عمليات إعادة الشحن معنا تُسلَّم في دقائق.</p>
-    </div>
-    <div class="feat">
-      <div class="icon-circle">🛡</div>
-      <h3>آمن</h3>
-      <p>سلامتكم هي أولويتنا. بفضل معاييرنا الأمنية الحديثة، نضمن لكم شحن بطاقتكم بأمان.</p>
-    </div>
-    <div class="feat">
-      <div class="icon-circle" style="font-size:1.3rem">¥£$</div>
-      <h3>أسعار واضحة وشفافة</h3>
-      <p>نلتزم بالشفافية في جميع التكاليف والرسوم. ونوضح لك دائمًا بالتفصيل أين تذهب أموالك.</p>
-    </div>
+  <h2>الأسئلة الشائعة</h2>
+  <div class="faq-list">
+    <div class="faq"><button class="faq-q"><span>كيف يمكنني إعادة شحن رصيد جوالي؟</span><span class="faq-icon">+</span></button><div class="faq-a">يمكنك إعادة شحن رصيد جوالك عبر عدة طرق رسمية: تطبيق المشغل، الموقع الرسمي، بطاقات الشحن من منافذ البيع، أجهزة الخدمة الذاتية، أو التطبيقات المصرفية.</div></div>
+    <div class="faq"><button class="faq-q"><span>ما هي طرق الدفع المتاحة لإعادة الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">تتوفر طرق متعددة منها: بطاقات الائتمان والخصم، المحافظ الإلكترونية، التحويل البنكي، وبطاقات الشحن المسبقة.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل يمكنني شحن رصيد لرقم آخر؟</span><span class="faq-icon">+</span></button><div class="faq-a">نعم، معظم طرق الشحن تتيح إمكانية إعادة تعبئة رصيد لرقم آخر عبر إدخال رقم المستفيد.</div></div>
+    <div class="faq"><button class="faq-q"><span>كم من الوقت تستغرق عملية الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">عادةً تصل عملية الشحن إلى الرقم المطلوب خلال دقائق معدودة من إتمام الدفع.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل هذا الموقع تابع لشركة اتصالات رسمية؟</span><span class="faq-icon">+</span></button><div class="faq-a">لا، هذا الموقع منصة مستقلة تماماً تديرها شركة الوطني للإتصالات م م ح، ولا يمثل أو يعمل كوكيل رسمي لأي شركة اتصالات.</div></div>
+    <div class="faq"><button class="faq-q"><span>ما الفرق بين الدفع المسبق والفوترة الشهرية؟</span><span class="faq-icon">+</span></button><div class="faq-a">الدفع المسبق يتطلب تعبئة الرصيد قبل الاستخدام ويمنحك تحكماً كاملاً بالإنفاق، بينما الفوترة الشهرية تعمل بفاتورة ثابتة وتوفر حزم أكبر.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل يحتفظ الموقع ببيانات بطاقتي البنكية؟</span><span class="faq-icon">+</span></button><div class="faq-a">لا، الموقع لا يجمع ولا يخزن أي بيانات بنكية أو معلومات بطاقات. الموقع يقدم معلومات إرشادية فقط.</div></div>
+    <div class="faq"><button class="faq-q"><span>ماذا أفعل إذا فشلت عملية الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">في حال فشل عملية الشحن، يُستحسن الانتظار لعدة دقائق والتأكد من إكمال العملية. إذا لم يصل الرصيد، تواصل مع خدمة عملاء المشغل.</div></div>
+    <div class="faq"><button class="faq-q"><span>كيف أتحقق من رصيد جوالي؟</span><span class="faq-icon">+</span></button><div class="faq-a">يمكنك التحقق من رصيدك عبر الاتصال بالرمز المخصص من قبل مشغلك، أو عبر تطبيق المشغل أو الدخول إلى حسابك على الموقع الرسمي.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل توجد رسوم إضافية على عملية الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">تختلف الرسوم حسب طريقة الدفع والمشغل. نحن ننصح بمراجعة التفاصيل الكاملة قبل إتمام عملية الشحن لمعرفة أي رسوم إضافية.</div></div>
+    <div class="faq"><button class="faq-q"><span>ما الحد الأدنى والأعلى لإعادة التعبئة؟</span><span class="faq-icon">+</span></button><div class="faq-a">تختلف الحدود باختلاف المشغل وطريقة الدفع، ولكنها عادةً تبدأ من 1 دينار كويتي أو ما يعادله.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل يمكنني إلغاء عملية الشحن بعد إتمامها؟</span><span class="faq-icon">+</span></button><div class="faq-a">عادةً لا يمكن إلغاء عملية الشحن بعد إتمامها بنجاح. يُنصح بالتحقق من تفاصيل العملية قبل التأكيد.</div></div>
+    <div class="faq"><button class="faq-q"><span>كيف أعيد تفعيل خط مفصول؟</span><span class="faq-icon">+</span></button><div class="faq-a">لإعادة تفعيل الخط المفصول، تواصل مع خدمة عملاء المشغل أو قم بتسديد المبلغ المستحق عبر الطرق الرسمية.</div></div>
+    <div class="faq"><button class="faq-q"><span>هل أستطيع تحويل رصيد لشخص آخر؟</span><span class="faq-icon">+</span></button><div class="faq-a">نعم، تتيح معظم شركات الاتصالات خدمة تحويل الرصيد بين المشتركين عبر رموز خاصة أو من خلال تطبيق المشغل.</div></div>
+    <div class="faq"><button class="faq-q"><span>كيف أتواصل مع إدارة الموقع؟</span><span class="faq-icon">+</span></button><div class="faq-a">يمكنك التواصل مع إدارة شركة الوطني للإتصالات م م ح عبر البريد الإلكتروني mariejoy@alwatanigroup.com أو الهاتف +971 50 558 3365.</div></div>
   </div>
 </section>
+
+<script>
+document.querySelectorAll('.faq-q').forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    const item=btn.parentElement;
+    const open=item.classList.contains('open');
+    document.querySelectorAll('.faq').forEach(f=>f.classList.remove('open'));
+    if(!open) item.classList.add('open');
+  });
+});
+</script>
 
 <section class="social">
   <h2>انضم إلى أكثر من مليون مستخدم Al Watani Telecom سعيد</h2>
