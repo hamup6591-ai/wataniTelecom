@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>الوطني للإتصالات - شحن رصيد الجوال بدون عمولة</title>
+<meta name="description" content="أرسل رصيد الجوال إلى أي دولة بدون عمولة - الوطني للإتصالات م م ح">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cairo',sans-serif;background:#fff;color:#1a1a1a;line-height:1.6}
+a{text-decoration:none;color:inherit}
+img{max-width:100%;display:block}
+.container{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* Header */
+.site-head{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:100}
+.site-head .inner{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.2rem;color:#0a3d62}
+.logo-mark{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#0a3d62,#1e88e5);display:flex;align-items:center;justify-content:center;color:#fff;font-weight:800}
+.nav-links{display:flex;gap:28px;font-weight:600;font-size:.95rem}
+.nav-links a:hover{color:#1e88e5}
+.cta-btn{background:#ff6b35;color:#fff;padding:10px 22px;border-radius:25px;font-weight:700;font-size:.9rem;transition:.3s}
+.cta-btn:hover{background:#e55a2b;transform:translateY(-1px)}
+.burger{display:none;background:none;border:none;font-size:1.6rem;cursor:pointer}
+
+/* Hero */
+.hero{background:linear-gradient(135deg,#f0f6ff 0%,#fff 100%);padding:60px 0 50px}
+.hero-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.hero h1{font-size:2.6rem;font-weight:800;color:#0a3d62;line-height:1.3;margin-bottom:18px}
+.hero h1 span{color:#ff6b35}
+.hero .sub{font-size:1.1rem;color:#555;margin-bottom:28px}
+.offer-card{background:#fff;border:2px solid #ff6b35;border-radius:16px;padding:22px;box-shadow:0 10px 30px rgba(10,61,98,.08);max-width:420px}
+.offer-card .row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px dashed #eee}
+.offer-card .row:last-child{border:none}
+.offer-card .label{color:#666;font-size:.9rem}
+.offer-card .val{font-weight:800;color:#0a3d62;font-size:1.2rem}
+.offer-card .val.hl{color:#ff6b35;font-size:1.5rem}
+.offer-note{font-size:.85rem;color:#888;margin-top:10px}
+.hero-visual{position:relative;display:flex;justify-content:center}
+.phone-mock{width:280px;height:520px;background:linear-gradient(135deg,#0a3d62,#1e88e5);border-radius:40px;padding:14px;box-shadow:0 30px 60px rgba(10,61,98,.3);position:relative}
+.phone-screen{background:#fff;border-radius:28px;height:100%;padding:24px 18px;overflow:hidden}
+.phone-screen h3{color:#0a3d62;font-size:1rem;margin-bottom:14px}
+.phone-row{background:#f5f8fc;border-radius:12px;padding:12px;margin-bottom:10px;font-size:.85rem}
+.phone-row b{color:#ff6b35}
+.phone-btn{background:#ff6b35;color:#fff;text-align:center;padding:12px;border-radius:12px;font-weight:700;margin-top:14px}
+
+/* Form */
+.form-section{padding:50px 0;background:#fff}
+.form-card{background:#fff;border-radius:20px;box-shadow:0 10px 40px rgba(0,0,0,.08);padding:40px;max-width:720px;margin:0 auto}
+.form-card h2{color:#0a3d62;font-size:1.6rem;margin-bottom:24px;text-align:center}
+.form-row{margin-bottom:18px}
+.form-row label{display:block;font-weight:600;margin-bottom:8px;color:#333}
+.form-row input,.form-row select{width:100%;padding:14px 16px;border:2px solid #e0e6ed;border-radius:12px;font-family:inherit;font-size:1rem;transition:.3s}
+.form-row input:focus,.form-row select:focus{outline:none;border-color:#1e88e5}
+.pay-logos{display:flex;gap:10px;justify-content:center;margin:18px 0;flex-wrap:wrap}
+.pay-logos span{background:#f5f8fc;padding:6px 14px;border-radius:8px;font-size:.8rem;color:#555;font-weight:600}
+.submit-btn{width:100%;background:#ff6b35;color:#fff;border:none;padding:16px;border-radius:12px;font-size:1.1rem;font-weight:700;cursor:pointer;transition:.3s}
+.submit-btn:hover{background:#e55a2b}
+.trust-row{display:flex;justify-content:center;gap:30px;margin-top:20px;flex-wrap:wrap}
+.trust-row .item{display:flex;align-items:center;gap:8px;color:#555;font-size:.9rem}
+.trust-row .star{color:#ffb800}
+
+/* Features */
+.features{padding:70px 0;background:#f8fafc}
+.features h2{text-align:center;font-size:2rem;color:#0a3d62;margin-bottom:12px}
+.features .lead{text-align:center;color:#666;margin-bottom:40px;font-size:1.05rem}
+.feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.feat{background:#fff;border-radius:16px;padding:32px 24px;text-align:center;transition:.3s}
+.feat:hover{transform:translateY(-4px);box-shadow:0 20px 40px rgba(0,0,0,.08)}
+.feat-icon{width:70px;height:70px;background:linear-gradient(135deg,#ff6b35,#ffb800);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 18px;font-size:1.8rem;color:#fff}
+.feat h3{color:#0a3d62;font-size:1.3rem;margin-bottom:10px}
+.feat p{color:#666}
+
+/* Social proof */
+.social{padding:60px 0;background:#0a3d62;color:#fff;text-align:center}
+.social h2{font-size:2rem;margin-bottom:12px}
+.social p{opacity:.9;margin-bottom:30px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;max-width:720px;margin:0 auto}
+.stat .num{font-size:2.5rem;font-weight:800;color:#ff6b35}
+.stat .lbl{opacity:.85}
+
+/* App section */
+.app-section{padding:70px 0;background:#fff}
+.app-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+.app-section h2{font-size:2rem;color:#0a3d62;margin-bottom:14px}
+.app-section p{color:#666;margin-bottom:24px;font-size:1.05rem}
+.store-btns{display:flex;gap:14px;flex-wrap:wrap}
+.store-btn{display:flex;align-items:center;gap:10px;background:#0a3d62;color:#fff;padding:12px 20px;border-radius:12px;transition:.3s}
+.store-btn:hover{background:#082d4a;transform:translateY(-2px)}
+.store-btn svg{width:28px;height:28px}
+.store-btn .lbl{font-size:.7rem;opacity:.85}
+.store-btn .name{font-size:.95rem;font-weight:700;line-height:1.2}
+.app-visual{text-align:center}
+.app-visual .big-circle{width:280px;height:280px;background:linear-gradient(135deg,#ff6b35,#ffb800);border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;font-size:5rem;color:#fff;box-shadow:0 20px 50px rgba(255,107,53,.3)}
+
+/* Footer */
+footer{background:#0a2a44;color:#c5d1dd;padding:50px 0 24px}
+.foot-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:34px}
+.foot-col h4{color:#fff;font-size:1rem;margin-bottom:16px}
+.foot-col ul{list-style:none}
+.foot-col ul li{margin-bottom:10px;font-size:.9rem}
+.foot-col a:hover{color:#ff6b35}
+.foot-brand{font-size:.9rem;line-height:1.7}
+.foot-brand .biz-name{color:#fff;font-weight:700;margin-bottom:10px;font-size:1rem}
+.foot-bottom{border-top:1px solid #1a3d5c;padding-top:20px;text-align:center;font-size:.85rem;opacity:.7}
+
+@media (max-width:860px){
+  .hero-grid,.app-grid,.feat-grid,.stats,.foot-grid{grid-template-columns:1fr}
+  .hero h1{font-size:2rem}
+  .nav-links{display:none}
+  .burger{display:block}
+  .phone-mock{width:240px;height:440px}
+  .app-visual .big-circle{width:220px;height:220px;font-size:4rem}
+  .form-card{padding:28px 20px}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="container inner">
+    <a href="#" class="logo"><span class="logo-mark">و</span>الوطني للإتصالات</a>
+    <nav class="nav-links">
+      <a href="#recharge">شحن الرصيد</a>
+      <a href="#features">لماذا نحن</a>
+      <a href="#app">التطبيق</a>
+      <a href="#contact">تواصل</a>
+    </nav>
+    <a href="#recharge" class="cta-btn">ابدأ الشحن</a>
+    <button class="burger" aria-label="القائمة">☰</button>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <h1>أرسل رصيد الجوال <span>بدون عمولة</span></h1>
+      <p class="sub">خدمة شحن دولية سريعة وآمنة لأكثر من 100 دولة - يصل الرصيد خلال دقائق</p>
+      <div class="offer-card">
+        <div class="row"><span class="label">تدفع</span><span class="val hl">5 USD</span></div>
+        <div class="row"><span class="label">يستلم المستفيد</span><span class="val">999.10 DZD</span></div>
+        <div class="row"><span class="label">الرسوم</span><span class="val" style="color:#2ecc71">0.00</span></div>
+        <p class="offer-note">* عرض الترحيب صالح للمستخدمين الجدد فقط</p>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="phone-mock">
+        <div class="phone-screen">
+          <h3>شحن سريع</h3>
+          <div class="phone-row">رقم المستفيد<br><b>+213 ••• ••• ••</b></div>
+          <div class="phone-row">المبلغ<br><b>5 USD</b></div>
+          <div class="phone-row">الوقت المتوقع<br><b>أقل من دقيقة</b></div>
+          <div class="phone-btn">تأكيد الشحن</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="form-section" id="recharge">
+  <div class="container">
+    <div class="form-card">
+      <h2>من الذي تريد إرسال شحن رصيد له؟</h2>
+      <form onsubmit="event.preventDefault();alert('سيتم التواصل معك قريباً');">
+        <div class="form-row">
+          <label>الدولة</label>
+          <select required>
+            <option value="">اختر الدولة</option>
+            <option>الجزائر</option>
+            <option>المغرب</option>
+            <option>مصر</option>
+            <option>تونس</option>
+            <option>السعودية</option>
+            <option>الإمارات</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>مبلغ الشحن</label>
+          <select required>
+            <option value="">اختر المبلغ</option>
+            <option>5 USD</option>
+            <option>10 USD</option>
+            <option>25 USD</option>
+            <option>50 USD</option>
+          </select>
+        </div>
+        <button type="submit" class="submit-btn">متابعة</button>
+        <div class="pay-logos">
+          <span>Visa</span><span>Mastercard</span><span>Apple Pay</span><span>Google Pay</span>
+        </div>
+        <p style="text-align:center;color:#888;font-size:.85rem">تم قبول كل طرق الدفع الكبرى</p>
+      </form>
+      <div class="trust-row">
+        <div class="item"><span class="star">★</span> 4.8 متجر آبل</div>
+        <div class="item"><span class="star">★</span> 4.4 جوجل بلاي</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="features">
+  <div class="container">
+    <h2>لماذا تختار الوطني للإتصالات؟</h2>
+    <p class="lead">نقدم أفضل خدمات الشحن الدولية بأعلى معايير الأمان والسرعة</p>
+    <div class="feat-grid">
+      <div class="feat">
+        <div class="feat-icon">⚡</div>
+        <h3>فورًا</h3>
+        <p>تصل عمليات الشحن خلال دقائق معدودة إلى المستفيد في أي دولة</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">🔒</div>
+        <h3>آمن تماماً</h3>
+        <p>نستخدم أحدث معايير الأمان والتشفير لحماية معاملاتك وبياناتك</p>
+      </div>
+      <div class="feat">
+        <div class="feat-icon">💎</div>
+        <h3>أسعار واضحة</h3>
+        <p>جميع التكاليف والرسوم معروضة مسبقاً - بدون أي رسوم خفية</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="social">
+  <div class="container">
+    <h2>انضم إلى أكثر من مليون مستخدم سعيد</h2>
+    <p>نحن نخدم العملاء منذ عام 2005 بفضل ثقتكم</p>
+    <div class="stats">
+      <div class="stat"><div class="num">+1M</div><div class="lbl">مستخدم نشط</div></div>
+      <div class="stat"><div class="num">100+</div><div class="lbl">دولة مدعومة</div></div>
+      <div class="stat"><div class="num">20</div><div class="lbl">سنة من الخبرة</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="app-section" id="app">
+  <div class="container app-grid">
+    <div>
+      <h2>حمّل تطبيق الوطني للإتصالات</h2>
+      <p>التطبيق يوفر لك المكالمات الدولية وشحن الرصيد بضغطة زر، في أي وقت ومن أي مكان</p>
+      <div class="store-btns">
+        <a href="#" class="store-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.9 5c.9 1.3 1.1 2.9.8 4.2-1.3-.1-2.7-.9-3.5-2-.8-1-1.3-2.5-.9-3.9 1.4.1 2.8.8 3.6 1.7m2.5 11.4c-.6 1.4-1 2-1.8 3.2-1.2 1.7-2.9 3.9-5 3.9-1.9 0-2.3-1.2-4.9-1.2-2.6 0-3.1 1.2-5 1.2-2.1 0-3.7-2-4.9-3.7-3.4-4.9-3.7-10.6-1.6-13.6 1.5-2.2 3.8-3.5 6-3.5 2.2 0 3.6 1.2 5.5 1.2 1.8 0 2.9-1.2 5.5-1.2 1.9 0 4 1.1 5.5 2.9-4.8 2.7-4 9.6.7 10.8"/></svg>
+          <div><div class="lbl">حمّل من</div><div class="name">App Store</div></div>
+        </a>
+        <a href="#" class="store-btn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M3 20.5V3.5c0-.4.2-.7.5-.9l9.9 9.4-9.9 9.4c-.3-.2-.5-.5-.5-.9m13.8-7.9l2.8 1.6c.5.3.5 1 0 1.3l-3.1 1.8-3.1-2.9 3.4-1.8m-9-9.3l10.2 5.8-2.9 2.7L4.7 3.5c.1 0 .2-.1.4-.1.2 0 .5.1.7 0M5.8 21.1l8.9-8.4 2.9 2.7-10.2 5.8c-.5.3-1.1.1-1.6-.1z"/></svg>
+          <div><div class="lbl">حمّل من</div><div class="name">Google Play</div></div>
+        </a>
+      </div>
+    </div>
+    <div class="app-visual">
+      <div class="big-circle">📱</div>
+    </div>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="container">
+    <div class="foot-grid">
+      <div class="foot-col foot-brand">
+        <div class="biz-name">الوطني للإتصالات م م ح</div>
+        شركة منطقة حرة مرخصة من مناطق دبي الاقتصادية المتكاملة (DAFZ)<br>
+        رقم الرخصة: 618<br>
+        العنوان: DAFZ, B 13-Row B2-LIU, دبي - الإمارات
+      </div>
+      <div class="foot-col">
+        <h4>الخدمات</h4>
+        <ul>
+          <li><a href="#recharge">شحن الرصيد</a></li>
+          <li><a href="#">المكالمات الدولية</a></li>
+          <li><a href="#">بيع خدمات الاتصالات</a></li>
+          <li><a href="#">التجارة الإلكترونية</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>الشركة</h4>
+        <ul>
+          <li><a href="#features">من نحن</a></li>
+          <li><a href="#app">التطبيق</a></li>
+          <li><a href="#">الشروط والأحكام</a></li>
+          <li><a href="#">سياسة الخصوصية</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>تواصل معنا</h4>
+        <ul>
+          <li>📧 mariejoy@alwatanigroup.com</li>
+          <li>📱 +971 50 558 3365</li>
+          <li>المدير: جيان عبد الرحيم نجم الخالدي</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      © 2026 الوطني للإتصالات م م ح - جميع الحقوق محفوظة
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
