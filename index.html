@@ -118,12 +118,63 @@ img{max-width:100%;display:block}
 <div class="form-wrap">
   <div class="form-card">
     <div style="text-align:center;margin-bottom:22px"><img src="logo.jpg" alt="الوطني للإتصالات" style="width:120px;height:120px;border-radius:50%;margin:0 auto"></div>
-    <form onsubmit="event.preventDefault();alert('سيتم التواصل معك قريباً');">
+    <form onsubmit="event.preventDefault();document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'});">
       <button type="submit" class="submit-btn">إعادة شحن الرصيد</button>
-      <button type="button" class="submit-btn" style="margin-top:12px" onclick="alert('إعادة التعبئة')">إعادة التعبئة</button>
+      <button type="button" class="submit-btn" style="margin-top:12px" onclick="document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'})">إعادة التعبئة</button>
     </form>
   </div>
 </div>
+
+<section id="recharge-guide" style="padding:70px 20px;background:#fff">
+  <div style="max-width:900px;margin:0 auto">
+    <h2 style="font-size:2rem;font-weight:800;text-align:center;margin-bottom:12px;color:#000">دليل إعادة تعبئة الرصيد</h2>
+    <p style="text-align:center;color:#666;max-width:640px;margin:0 auto 40px;line-height:1.8">دليل إرشادي عام يوضح الطرق الشائعة لإعادة تعبئة رصيد الجوال. يرجى الرجوع إلى مزود الخدمة الخاص بك لتفاصيل الطرق الرسمية المتاحة.</p>
+
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;margin-bottom:40px">
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">📱</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">عبر تطبيق المشغل</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">حمّل تطبيق مزود الخدمة الرسمي من المتجر، سجّل الدخول، واختر خيار "إعادة تعبئة الرصيد"، ثم اتبع الخطوات لإتمام العملية.</p>
+      </div>
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">🌐</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">الموقع الرسمي للمشغل</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">ادخل إلى الموقع الرسمي لشركة الاتصالات، أدخل رقم المستفيد ومبلغ التعبئة، ثم اختر طريقة الدفع المناسبة.</p>
+      </div>
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">💳</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">بطاقات الشحن المسبقة</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">اشترِ بطاقة شحن من منافذ البيع المعتمدة، ثم اتصل بالرمز المخصص من المشغل وأدخل رقم البطاقة لإضافة الرصيد.</p>
+      </div>
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">🏧</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">أجهزة الخدمة الذاتية</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">توجد في فروع المشغل ومراكز التسوق، تتيح لك شحن رصيدك نقداً أو ببطاقتك البنكية خلال ثوانٍ معدودة.</p>
+      </div>
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">🏦</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">التطبيقات المصرفية</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">معظم البنوك توفر خدمة إعادة شحن رصيد الجوال عبر تطبيقها، اختر خيار "دفع الفواتير" أو "شحن رصيد" واتبع التعليمات.</p>
+      </div>
+      <div style="background:#fff;border:2px solid #f07a8d;border-radius:14px;padding:24px;text-align:right">
+        <div style="font-size:2rem;margin-bottom:10px">#️⃣</div>
+        <h3 style="font-size:1.2rem;font-weight:700;margin-bottom:10px;color:#000">الرموز السريعة USSD</h3>
+        <p style="color:#555;font-size:.95rem;line-height:1.8">يوفر معظم المشغلين رموزاً مثل *122# لإدارة الرصيد وإعادة التعبئة بسرعة دون الحاجة للإنترنت.</p>
+      </div>
+    </div>
+
+    <div style="background:#fff5f6;border:1px solid #ffd5da;border-radius:12px;padding:20px;text-align:right">
+      <h4 style="color:#000;font-weight:800;margin-bottom:10px">نصائح مهمة قبل إعادة التعبئة</h4>
+      <ul style="color:#444;line-height:2;padding-right:20px">
+        <li>تأكد من رقم المستفيد قبل إتمام أي عملية.</li>
+        <li>احتفظ بإيصال العملية حتى وصول الرصيد.</li>
+        <li>استخدم القنوات الرسمية فقط لمزود الخدمة.</li>
+        <li>لا تشارك بيانات بطاقتك البنكية مع أي طرف غير موثوق.</li>
+        <li>راجع الرسوم والشروط لدى المشغل قبل الشحن.</li>
+      </ul>
+    </div>
+  </div>
+</section>
 
 <section class="pay-section">
   <h3 style="font-size:1.6rem;font-weight:800;margin-bottom:8px">Al Watani Telecom FZE</h3>
