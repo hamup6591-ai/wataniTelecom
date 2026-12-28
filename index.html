@@ -113,15 +113,15 @@ img{max-width:100%;display:block}
 
 <section class="hero">
   <h1>Al Watani Telecom FZE</h1>
+  <p style="font-size:1.1rem;opacity:.95;max-width:620px;margin:0 auto;line-height:1.7">دليل إرشادي ومعلوماتي مستقل حول خدمات الاتصالات — هذا الموقع لا يقدّم خدمات اتصالات ولا يجمع مدفوعات.</p>
 </section>
 
 <div class="form-wrap">
   <div class="form-card">
     <div style="text-align:center;margin-bottom:22px"><img src="logo.jpg" alt="الوطني للإتصالات" style="width:120px;height:120px;border-radius:50%;margin:0 auto"></div>
-    <form onsubmit="event.preventDefault();document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'});">
-      <button type="submit" class="submit-btn">إعادة شحن الرصيد</button>
-      <button type="button" class="submit-btn" style="margin-top:12px" onclick="document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'})">إعادة التعبئة</button>
-    </form>
+    <div style="text-align:center;margin-bottom:16px;color:#666;font-size:.95rem;line-height:1.7">تصفّح الدلائل الإرشادية أدناه. هذه أزرار تنقل داخل الموقع فقط ولا تُجري أي معاملة.</div>
+    <button type="button" class="submit-btn" onclick="document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'})">دليل إعادة شحن الرصيد</button>
+    <button type="button" class="submit-btn" style="margin-top:12px" onclick="document.getElementById('recharge-guide').scrollIntoView({behavior:'smooth'})">دليل إعادة التعبئة</button>
   </div>
 </div>
 
@@ -215,7 +215,7 @@ img{max-width:100%;display:block}
     <div class="faq"><button class="faq-q"><span>ماذا أفعل إذا فشلت عملية الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">في حال فشل عملية الشحن، يُستحسن الانتظار لعدة دقائق والتأكد من إكمال العملية. إذا لم يصل الرصيد، تواصل مع خدمة عملاء المشغل.</div></div>
     <div class="faq"><button class="faq-q"><span>كيف أتحقق من رصيد جوالي؟</span><span class="faq-icon">+</span></button><div class="faq-a">يمكنك التحقق من رصيدك عبر الاتصال بالرمز المخصص من قبل مشغلك، أو عبر تطبيق المشغل أو الدخول إلى حسابك على الموقع الرسمي.</div></div>
     <div class="faq"><button class="faq-q"><span>هل توجد رسوم إضافية على عملية الشحن؟</span><span class="faq-icon">+</span></button><div class="faq-a">تختلف الرسوم حسب طريقة الدفع ومزود الخدمة. يُنصح بمراجعة التفاصيل الكاملة لدى المشغل قبل إتمام عملية الشحن لمعرفة أي رسوم إضافية.</div></div>
-    <div class="faq"><button class="faq-q"><span>ما الحد الأدنى والأعلى لإعادة التعبئة؟</span><span class="faq-icon">+</span></button><div class="faq-a">تختلف الحدود باختلاف المشغل وطريقة الدفع، ولكنها عادةً تبدأ من 1 دينار كويتي أو ما يعادله.</div></div>
+    <div class="faq"><button class="faq-q"><span>ما الحد الأدنى والأعلى لإعادة التعبئة؟</span><span class="faq-icon">+</span></button><div class="faq-a">تختلف الحدود باختلاف المشغل وطريقة الدفع وبلد الاستخدام. يُرجى مراجعة مزوّد الخدمة الخاص بك لمعرفة القيم الدقيقة المعتمدة.</div></div>
     <div class="faq"><button class="faq-q"><span>هل يمكنني إلغاء عملية الشحن بعد إتمامها؟</span><span class="faq-icon">+</span></button><div class="faq-a">عادةً لا يمكن إلغاء عملية الشحن بعد إتمامها بنجاح. يُنصح بالتحقق من تفاصيل العملية قبل التأكيد.</div></div>
     <div class="faq"><button class="faq-q"><span>كيف أعيد تفعيل خط مفصول؟</span><span class="faq-icon">+</span></button><div class="faq-a">لإعادة تفعيل الخط المفصول، تواصل مع خدمة عملاء المشغل أو قم بتسديد المبلغ المستحق عبر الطرق الرسمية.</div></div>
     <div class="faq"><button class="faq-q"><span>هل أستطيع تحويل رصيد لشخص آخر؟</span><span class="faq-icon">+</span></button><div class="faq-a">نعم، تتيح معظم شركات الاتصالات خدمة تحويل الرصيد بين المشتركين عبر رموز خاصة أو من خلال تطبيق المشغل.</div></div>
@@ -280,7 +280,6 @@ document.querySelectorAll('.faq-q').forEach(btn=>{
   <p>لديك أسئلة؟ الرجاء مراسلتنا عبر عنوان البريد الإلكتروني</p>
   <p><a href="mailto:mariejoy@alwatanigroup.com">mariejoy@alwatanigroup.com</a></p>
   <p class="copy">الوطني للإتصالات م م ح © حقوق النشر 2026</p>
-  <p class="copy">This site is protected by reCAPTCHA.</p>
 </footer>
 
 </body>
